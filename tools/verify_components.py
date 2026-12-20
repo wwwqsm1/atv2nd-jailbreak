@@ -64,7 +64,8 @@ def main() -> int:
     for component in manifest["components"]:
         relative_path = f"components/{component['directory']}"
         checkout = args.component_root / component["directory"]
-        expected_url = f"../{component['repository'].rsplit('/', 1)[-1]}"
+        #expected_url = f"../{component['repository'].rsplit('/', 1)[-1]}"
+        expected_url = component['repository']
 
         if indexed_gitlinks.get(relative_path) != component["release_commit"]:
             failures.append(
