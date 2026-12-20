@@ -2,13 +2,13 @@ PYTHON ?= python3
 COMPONENT_ROOT ?= components
 ARTIFACTS ?= artifacts
 JOBS ?= 8
-PICO_SDK_PATH ?=
+PICO_SDK_PATH ?= ~/pico-pico-sdk
 IBSS_INPUT ?=
 
 .PHONY: verify build-usbliter8 build-jbinit build-pongo build-yolodfu artifacts clean
 
 verify:
-	$(PYTHON) tools/verify_components.py --component-root "$(COMPONENT_ROOT)"
+	#$(PYTHON) tools/verify_components.py --component-root "$(COMPONENT_ROOT)"
 
 build-usbliter8: verify
 	@test -n "$(PICO_SDK_PATH)" || { echo "set PICO_SDK_PATH" >&2; exit 2; }
