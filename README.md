@@ -28,7 +28,7 @@ by the tested chain.
 ## Clone
 
 ```sh
-git clone --recurse-submodules https://github.com/burnegg/atv2nd-jailbreak.git
+git clone --recurse-submodules https://github.com/wwwqsm1/atv2nd-jailbreak.git
 cd atv2nd-jailbreak
 make verify
 ```
